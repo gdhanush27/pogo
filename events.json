@@ -1,46 +1,5 @@
 [
   {
-    "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) Raid Hour",
-    "url": "https://leekduck.com/events/raidhour20261125/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
-    "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) Raid Hour",
-    "start_date": null,
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "description": "A Raid Hour featuring Deoxys (Normal, Defense, Attack, and Speed Formes) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-    "detail_types": [
-      "Raid Hour"
-    ],
-    "pokemon_sections": {},
-    "is_ongoing": false
-  },
-  {
-    "name": "Noibat Spotlight Hour",
-    "url": "https://leekduck.com/events/pokemonspotlighthour2026-11-26/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/pokemonspotlighthour.jpg",
-    "title": "Noibat Spotlight Hour",
-    "start_date": null,
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "description": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time. November 26 : The featured Pokémon is Noibat and the special bonus is 2× Catch Candy .",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-    "detail_types": [
-      "Pokémon Spotlight Hour"
-    ],
-    "pokemon_sections": {
-      "spawns": [
-        {
-          "name": "Noibat",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_714_00.png"
-        }
-      ]
-    },
-    "is_ongoing": false
-  },
-  {
     "name": "Clefable Super Mega Raid Day",
     "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/clefable-super-mega-raid-day-2026.jpg",
