@@ -1,35 +1,5 @@
 [
   {
-    "name": "Clefable Super Mega Raid Day",
-    "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/clefable-super-mega-raid-day-2026.jpg",
-    "title": "Clefable Super Mega Raid Day",
-    "start_date": null,
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "description": "Mega Clefable makes its Pokémon GO debut during Clefable Super Mega Raid Day on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time!",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/clefable-super-mega-raid-day-2026.jpg",
-    "detail_types": [
-      "Raid Day"
-    ],
-    "pokemon_sections": {
-      "Encounter after defeating Mega Clefable": [
-        {
-          "name": "Clefable",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_036_00.png"
-        }
-      ],
-      "Shiny": [
-        {
-          "name": "Clefable",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_036_00_shiny.png"
-        }
-      ]
-    },
-    "is_ongoing": false
-  },
-  {
     "name": "Twilight Wishes",
     "url": "https://leekduck.com/events/twilight-wishes-2026/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/twilight-wishes-2026.jpg?v2",
@@ -674,6 +644,22 @@
         {
           "name": "Slakoth",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_287_00.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png"
+        },
+        {
+          "name": "Sandygast",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm769.icon.png"
         },
         {
           "name": "Snorlax",
@@ -1562,20 +1548,49 @@
     "is_ongoing": false
   },
   {
-    "name": "Raid Day",
-    "url": "https://leekduck.com/events/raid-day-december-2026/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
-    "title": "Raid Day",
+    "name": "Clone Special Raid Day",
+    "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
+    "title": "Clone Special Raid Day",
     "start_date": null,
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "The Raid Day event will take place on December 19, 2026 from 2 pm to 5 pm. Stay tuned for more details.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+    "description": "Armored Mewtwo and Clone Pokémon return during Clone Special Raid Day on December 19, 2026! This all-day event features Clone Pokémon in raids and Armored Mewtwo from 2:00 p.m. to 5:00 p.m. local time.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
     "detail_types": [
       "Raid Day"
     ],
-    "pokemon_sections": {},
+    "pokemon_sections": {
+      "raid_pokemon": {
+        "In 1-Star Raids": [
+          {
+            "name": "Pikachu",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0025_00_pgo_copy2019.png"
+          }
+        ],
+        "In 3-Star Raids": [
+          {
+            "name": "Venusaur",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0003_00_pgo_copy2019.png"
+          },
+          {
+            "name": "Charizard",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0006_00_pgo_copy2019.png"
+          },
+          {
+            "name": "Blastoise",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0009_00_pgo_copy2019.png"
+          }
+        ],
+        "In 5-Star Raids": [
+          {
+            "name": "Armored Mewtwo",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0150_00_pgo_a.png"
+          }
+        ]
+      }
+    },
     "is_ongoing": false
   },
   {
