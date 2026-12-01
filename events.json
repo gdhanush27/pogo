@@ -608,20 +608,6 @@
           }
         ]
       },
-      "Field Research Task Rewards": [
-        {
-          "name": "Shellder",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_090_00.png"
-        },
-        {
-          "name": "Psyduck",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_054_00.png"
-        },
-        {
-          "name": "Tentacool",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_072_00.png"
-        }
-      ],
       "Shiny": [
         {
           "name": "Pyukumuku",
@@ -2633,8 +2619,24 @@
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00.png"
         },
         {
+          "name": "Elekid",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00.png"
+        },
+        {
+          "name": "Magby",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00.png"
+        },
+        {
+          "name": "Azurill",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_298_00.png"
+        },
+        {
           "name": "Swablu",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_333_00.png"
+        },
+        {
+          "name": "Larvesta",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm636.icon.png"
         },
         {
           "name": "Yamper",
@@ -2647,8 +2649,24 @@
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_108_00.png"
         },
         {
+          "name": "Munchlax",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_446_00.png"
+        },
+        {
+          "name": "Larvesta",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm636.icon.png"
+        },
+        {
           "name": "Snom",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm872.icon.png"
+        },
+        {
+          "name": "Indeedee (Male)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm876.fMALE.icon.png?v2"
+        },
+        {
+          "name": "Indeedee (Female)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm876.fFEMALE.icon.png?v2"
         },
         {
           "name": "Flittle",
@@ -2669,7 +2687,15 @@
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm942.icon.png"
         }
       ],
-      "In 7 km Eggs": [
+      "In 7 km Eggs From Friend Gifts": [
+        {
+          "name": "Alolan Diglett",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png"
+        },
+        {
+          "name": "Galarian Meowth",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_31.png"
+        },
         {
           "name": "Alolan Geodude",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png"
@@ -2681,6 +2707,14 @@
         {
           "name": "Galarian Zigzagoon",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_263_31.png"
+        },
+        {
+          "name": "Galarian Darumaka",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_554_31.png"
+        },
+        {
+          "name": "Galarian Stunfisk",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_618_31.png"
         }
       ],
       "In 7 km Eggs From Route Rewards": [
@@ -2689,15 +2723,31 @@
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png"
         },
         {
+          "name": "Galarian Slowpoke",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_079_31.png"
+        },
+        {
           "name": "Hisuian Sneasel",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm215.fHISUIAN.icon.png"
         },
         {
           "name": "Galarian Corsola",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm222.fGALARIAN.icon.png"
+        },
+        {
+          "name": "Basculin (White Striped)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm550.fWHITE_STRIPED.icon.png"
         }
       ],
       "In 10 km Eggs": [
+        {
+          "name": "Dratini",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_147_00.png"
+        },
+        {
+          "name": "Larvesta",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm636.icon.png"
+        },
         {
           "name": "Honedge",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_679_00.png"
@@ -2709,6 +2759,10 @@
         {
           "name": "Charcadet",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.icon.png"
+        },
+        {
+          "name": "Tinkatink",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.icon.png"
         }
       ],
       "In 10 km Eggs from Adventure Sync Rewards": [
