@@ -1,380 +1,5 @@
 [
   {
-    "name": "Twilight Wishes",
-    "url": "https://leekduck.com/events/twilight-wishes-2026/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/twilight-wishes-2026.jpg?v2",
-    "title": "Twilight Wishes",
-    "start_date": null,
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "description": "Celebrate Twilight Wishes with Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff! Enjoy increased chances to encounter Shiny Staryu and Shiny Elgyem, event-themed raids and Field Research, and rewards and bonuses from the event GO Pass. Twilight Wishes runs from Tuesday, November 24, at 10:00 a.m. to Monday, November 30, 2026, at 8:00 p.m. local time .",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/twilight-wishes-2026.jpg?v2",
-    "detail_types": [
-      "Event"
-    ],
-    "pokemon_sections": {
-      "Bonuses": [
-        {
-          "name": "Shiny Staryu",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_120_00_shiny.png"
-        },
-        {
-          "name": "Shiny Elgyem",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_605_00_shiny.png"
-        }
-      ],
-      "Featured Pokémon": [
-        {
-          "name": "Espeon wearing a sun scarf",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm196.fGOFEST_2024_SSCARF.icon.png"
-        },
-        {
-          "name": "Umbreon wearing a moon scarf",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm197.fGOFEST_2024_MSCARF.icon.png"
-        },
-        {
-          "name": "Rockruff",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm744.icon.png"
-        }
-      ],
-      "raid_pokemon": {
-        "One-Star Raids": [
-          {
-            "name": "Sun Crown Pikachu",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fGOFEST_2024_STIARA.icon.png"
-          },
-          {
-            "name": "Moon Crown Pikachu",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fGOFEST_2024_MTIARA.icon.png"
-          }
-        ],
-        "Three-Star Raids": [
-          {
-            "name": "Day Scarf Espeon",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm196.fGOFEST_2024_SSCARF.icon.png"
-          },
-          {
-            "name": "Night Scarf Umbreon",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm197.fGOFEST_2024_MSCARF.icon.png"
-          }
-        ],
-        "Mega Raids": [
-          {
-            "name": "Mega Beedrill",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_015_51.png"
-          },
-          {
-            "name": "Mega Houndoom",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_229_51.png"
-          },
-          {
-            "name": "Mega Sableye",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_302_51.png"
-          },
-          {
-            "name": "Mega Manectric",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_310_51.png"
-          }
-        ]
-      },
-      "November 24, until 10:00 p.m. local time": [
-        {
-          "name": "Cresselia",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_488_00.png"
-        },
-        {
-          "name": "Darkrai",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_491_00.png"
-        }
-      ],
-      "November 25 at 6:00 a.m. to November 30 at 8:00 p.m. local time": [
-        {
-          "name": "Deoxys (Normal)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_11.png"
-        },
-        {
-          "name": "Deoxys (Defense)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_13.png"
-        },
-        {
-          "name": "Deoxys (Attack)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_12.png"
-        },
-        {
-          "name": "Deoxys (Speed)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_14.png"
-        }
-      ],
-      "Increased Shiny Chances": [
-        {
-          "name": "Staryu",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_120_00_shiny.png"
-        },
-        {
-          "name": "Starmie",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_121_00_shiny.png"
-        },
-        {
-          "name": "Elgyem",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00_shiny.png"
-        },
-        {
-          "name": "Beheeyem",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_606_00_shiny.png"
-        }
-      ],
-      "spawns": [
-        {
-          "name": "Clefairy",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_035_00.png"
-        },
-        {
-          "name": "Jigglypuff",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_039_00.png"
-        },
-        {
-          "name": "Staryu",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_120_00.png"
-        },
-        {
-          "name": "Chimecho",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_358_00.png"
-        },
-        {
-          "name": "Munna",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_517_00.png"
-        },
-        {
-          "name": "Elgyem",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_605_00.png"
-        },
-        {
-          "name": "Rockruff",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm744.icon.png"
-        }
-      ]
-    },
-    "is_ongoing": false
-  },
-  {
-    "name": "Dynamax Cryogonal during Max Monday",
-    "url": "https://leekduck.com/events/max-mondays-2026-11-30/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
-    "title": "Dynamax Cryogonal during Max Monday",
-    "start_date": null,
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "description": "Dynamax Cryogonal may appear in Max Battles from November 30, 2026 through December 6, 2026 . These Dynamax Pokémon may appear in Max Battles throughout this season. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays. On November 30, 2026 , the featured Dynamax Pokémon is Cryogonal .",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-    "detail_types": [
-      "Max Mondays"
-    ],
-    "pokemon_sections": {
-      "Menu": [
-        {
-          "name": "Cryogonal",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_615_00.png"
-        }
-      ]
-    },
-    "is_ongoing": false
-  },
-  {
-    "name": "Twilight Trails",
-    "url": "https://leekduck.com/events/season-24-twilight-trails/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-09-08-season-24-twilight-trails/season-24-twilight-trails.jpg",
-    "title": "Twilight Trails",
-    "start_date": null,
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "description": "Welcome to Pokémon GO: Twilight Trails! In Pokémon GO, Seasons are periods of time that feature new events, Pokémon debuts, and surprises that all follow a certain theme. As the Seasons change, you may find different Pokémon appearing in your area and hatching from Eggs. Make sure to explore during each in-game Season to collect and train as many different Pokémon as you can! You’ll also enjoy special bonuses as you do.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-09-08-season-24-twilight-trails/season-24-twilight-trails.jpg",
-    "detail_types": [
-      "Season"
-    ],
-    "pokemon_sections": {
-      "Pokémon Debuts": [
-        {
-          "name": "Maschiff",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm942.icon.png"
-        },
-        {
-          "name": "Mabosstiff",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm943.icon.png"
-        }
-      ],
-      "Max Pokémon Debuts": [
-        {
-          "name": "Rhyhorn",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_111_00.png"
-        },
-        {
-          "name": "Sneasel",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_215_00.png"
-        },
-        {
-          "name": "Uxie",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_480_00.png"
-        },
-        {
-          "name": "Mesprit",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_481_00.png"
-        },
-        {
-          "name": "Azelf",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_482_00.png"
-        },
-        {
-          "name": "Sizzlipede",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pm850.icon.png"
-        }
-      ],
-      "In 2 km Eggs": [
-        {
-          "name": "Elekid",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00.png"
-        },
-        {
-          "name": "Magby",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00.png"
-        },
-        {
-          "name": "Azurill",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_298_00.png"
-        }
-      ],
-      "In 5 km Eggs": [
-        {
-          "name": "Mime Jr.",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_439_00.png"
-        },
-        {
-          "name": "Munchlax",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_446_00.png"
-        },
-        {
-          "name": "Larvesta",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm636.icon.png"
-        },
-        {
-          "name": "Sizzlipede",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm850.icon.png"
-        },
-        {
-          "name": "Snom",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm872.icon.png"
-        },
-        {
-          "name": "Indeedee (Male)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm876.fMALE.icon.png?v2"
-        },
-        {
-          "name": "Indeedee (Female)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm876.fFEMALE.icon.png?v2"
-        },
-        {
-          "name": "Fidough",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm926.icon.png"
-        },
-        {
-          "name": "Maschiff",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm942.icon.png"
-        }
-      ],
-      "In 5 km Eggs from Adventure Sync Rewards": [
-        {
-          "name": "Tyrogue",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png"
-        },
-        {
-          "name": "Sableye",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_302_00.png"
-        },
-        {
-          "name": "Budew",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_406_00.png"
-        }
-      ],
-      "In 7 km Eggs": [
-        {
-          "name": "Galarian Meowth",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_31.png"
-        },
-        {
-          "name": "Galarian Zigzagoon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_263_31.png"
-        },
-        {
-          "name": "Galarian Stunfisk",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_618_31.png"
-        }
-      ],
-      "In 7 km Eggs From Route Rewards": [
-        {
-          "name": "Galarian Slowpoke",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_079_31.png"
-        },
-        {
-          "name": "Hisuian Sneasel",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm215.fHISUIAN.icon.png"
-        },
-        {
-          "name": "Galarian Corsola",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm222.fGALARIAN.icon.png"
-        }
-      ],
-      "In 10 km Eggs": [
-        {
-          "name": "Dratini",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_147_00.png"
-        },
-        {
-          "name": "Honedge",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_679_00.png"
-        },
-        {
-          "name": "Impidimp",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm859.icon.png"
-        }
-      ],
-      "In 10 km Eggs from Adventure Sync Rewards": [
-        {
-          "name": "Bagon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png"
-        },
-        {
-          "name": "Druddigon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_621_00.png"
-        },
-        {
-          "name": "Drampa",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png"
-        }
-      ]
-    },
-    "is_ongoing": false
-  },
-  {
-    "name": "GO Pass: November",
-    "url": "https://leekduck.com/events/go-pass-november-2026/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-11-03-go-pass-november-2026/go-pass-november-2026.jpg",
-    "title": "GO Pass: November",
-    "start_date": null,
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "description": "Earn PokéCoins and encounter Groudon in GO Pass: November! The GO Pass and GO Pass Deluxe for November will be available from November 3, 2026 at 10:00 am to December 1, 2026 at 10:00 am local time.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-03-go-pass-november-2026/go-pass-november-2026.jpg",
-    "detail_types": [
-      "GO Pass"
-    ],
-    "pokemon_sections": {},
-    "is_ongoing": false
-  },
-  {
     "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
     "url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/tornadus.jpg",
@@ -1750,18 +1375,113 @@
   {
     "name": "Winter Holiday 2026",
     "url": "https://leekduck.com/events/winter-holiday-2026/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
     "title": "Winter Holiday 2026",
     "start_date": null,
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "The Winter Holiday 2026 event will take place from December 22 to December 28, 2026. Stay tuned for more details.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+    "description": "Celebrate Winter Holiday with Tangela, Tangrowth, Paldean Wooper, and Clodsire wearing holiday attire! Shiny Rolycoly debuts, Mega Glalie can reach Super Max Level, and an event GO Pass offers rewards and milestone bonuses. The event runs from December 22, 2026 at 10 am to December 28, 2026 at 8 pm local time .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
     "detail_types": [
       "Event"
     ],
-    "pokemon_sections": {},
+    "pokemon_sections": {
+      "Pokémon Debuts": [
+        {
+          "name": "Winter Attire Tangela",
+          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png"
+        },
+        {
+          "name": "Winter Attire Tangrowth",
+          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png"
+        },
+        {
+          "name": "Winter Attire Paldean Wooper",
+          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png"
+        },
+        {
+          "name": "Winter Attire Clodsire",
+          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png"
+        }
+      ],
+      "Mega Glalie: Super Max Level": [
+        {
+          "name": "Mega Glalie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png"
+        }
+      ],
+      "raid_pokemon": {
+        "One-Star Raids": [
+          {
+            "name": "Holiday Attire Dedenne",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm702.cWINTER_2024.icon.png"
+          },
+          {
+            "name": "Holiday Wooloo",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm831.cHOLIDAY_2024.icon.png"
+          },
+          {
+            "name": "Rolycoly",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm837.icon.png"
+          }
+        ],
+        "Three-Star Raids": [
+          {
+            "name": "Winter Attire Sudowoodo",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm185.fWINTER_2025.icon.png"
+          },
+          {
+            "name": "Winter Attire Tangrowth",
+            "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png"
+          },
+          {
+            "name": "Winter Attire Charjabug",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm737.fWINTER_2025.icon.png"
+          },
+          {
+            "name": "Winter Attire Clodsire",
+            "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png"
+          }
+        ]
+      },
+      "Shiny Rolycoly Debut": [
+        {
+          "name": "Rolycoly",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.s.icon.png"
+        },
+        {
+          "name": "Carkol",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm838.s.icon.png"
+        },
+        {
+          "name": "Coalossal",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm839.s.icon.png"
+        }
+      ],
+      "spawns": [
+        {
+          "name": "Holiday Delibird",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm225.fWINTER_2020.icon.png"
+        },
+        {
+          "name": "Vanillite",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_582_00.png"
+        },
+        {
+          "name": "Cryogonal",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_615_00.png"
+        },
+        {
+          "name": "Winter Attire Tangela",
+          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png"
+        },
+        {
+          "name": "Winter Attire Paldean Wooper",
+          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
@@ -2423,19 +2143,1057 @@
   {
     "name": "Pokémon GO Tour: Alola - Kaohsiung 2027",
     "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung-2027.jpg",
     "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
     "start_date": null,
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon. Dates: February 19–21, 2027 Location: Kaohsiung, Taiwan Event hours: To be announced Join fellow Trainers for a real-world Pokémon GO Tour event with special in-person gameplay. Tickets for the in-person experiences and the global in-game event will be available next Season, along with more event details. Stay tuned! Read the official announcement .",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+    "description": "Pokémon GO Tour returns to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon. Dates: February 19–21, 2027 Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan Event hours: 9:00 a.m. – 5:00 p.m. GMT+8 each day Ticket price: NT$818 An in-person ticket is required for daytime event gameplay. The ticket provides one selected event day. Optional add-ons extend citywide gameplay, and Ultra Night is sold separately.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung-2027.jpg",
     "detail_types": [
       "Pokémon GO Tour",
       "Location-specific"
     ],
-    "pokemon_sections": {},
+    "pokemon_sections": {
+      "Four New Costumed Pikachu": [
+        {
+          "name": "Pikachu wearing Elio's cap",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Selene's beanie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Elio's hat",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Selene's hat",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png"
+        }
+      ],
+      "Ultra Night": [
+        {
+          "name": "Nihilego",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm793.icon.png"
+        },
+        {
+          "name": "Buzzwole",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm794.icon.png"
+        },
+        {
+          "name": "Pheromosa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm795.icon.png"
+        },
+        {
+          "name": "Xurkitree",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm796.icon.png"
+        },
+        {
+          "name": "Celesteela",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm797.icon.png"
+        },
+        {
+          "name": "Kartana",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm798.icon.png"
+        },
+        {
+          "name": "Guzzlord",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm799.icon.png"
+        },
+        {
+          "name": "Stakataka",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm805.icon.png"
+        },
+        {
+          "name": "Blacephalon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm806.icon.png"
+        }
+      ],
+      "Masterful Training Ground": [
+        {
+          "name": "Alolan Rattata",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png"
+        },
+        {
+          "name": "Alolan Grimer",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png"
+        },
+        {
+          "name": "Alolan Marowak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Pikipek",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm731.icon.png"
+        },
+        {
+          "name": "Yungoos",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm734.icon.png"
+        },
+        {
+          "name": "Crabrawler",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png"
+        },
+        {
+          "name": "Stufful",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm759.icon.png"
+        },
+        {
+          "name": "Passimian",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm766.icon.png"
+        },
+        {
+          "name": "Komala",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png"
+        }
+      ],
+      "Abundant Rocky Reef": [
+        {
+          "name": "Alolan Geodude",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png"
+        },
+        {
+          "name": "Alolan Marowak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Rockruff",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png"
+        },
+        {
+          "name": "Mareanie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png"
+        },
+        {
+          "name": "Dewpider",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png"
+        },
+        {
+          "name": "Fomantis",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm753.icon.png"
+        },
+        {
+          "name": "Wimpod",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png"
+        },
+        {
+          "name": "Bruxish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm779.icon.png"
+        }
+      ],
+      "Uncanny Mini Mart": [
+        {
+          "name": "Alolan Raichu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png"
+        },
+        {
+          "name": "Alolan Sandshrew",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png"
+        },
+        {
+          "name": "Alolan Vulpix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png"
+        },
+        {
+          "name": "Alolan Meowth",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Grubbin",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm736.icon.png"
+        },
+        {
+          "name": "Sandygast",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png"
+        },
+        {
+          "name": "Togedemaru",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm777.icon.png"
+        },
+        {
+          "name": "Mimikyu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm778.fDISGUISED.icon.png"
+        }
+      ],
+      "Paradise Surf Shack": [
+        {
+          "name": "Alolan Raichu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png"
+        },
+        {
+          "name": "Alolan Diglett",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png"
+        },
+        {
+          "name": "Alolan Exeggutor",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_103_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Cutiefly",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm742.icon.png"
+        },
+        {
+          "name": "Mudbray",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm749.icon.png"
+        },
+        {
+          "name": "Morelull",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png"
+        },
+        {
+          "name": "Bounsweet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm761.icon.png"
+        },
+        {
+          "name": "Oranguru",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm765.icon.png"
+        },
+        {
+          "name": "Jangmo-o",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm782.icon.png"
+        }
+      ],
+      "Across the Habitats": [
+        {
+          "name": "Drampa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png"
+        },
+        {
+          "name": "Dhelmise",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2"
+        }
+      ],
+      "Incense Encounters": [
+        {
+          "name": "Pikachu wearing Elio's cap",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Selene's beanie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Elio's hat",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Selene's hat",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png"
+        }
+      ],
+      "2 km Eggs": [
+        {
+          "name": "Alolan Sandshrew",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png"
+        },
+        {
+          "name": "Alolan Vulpix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png"
+        },
+        {
+          "name": "Alolan Diglett",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png"
+        },
+        {
+          "name": "Alolan Meowth",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png"
+        },
+        {
+          "name": "Alolan Geodude",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png"
+        },
+        {
+          "name": "Alolan Grimer",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png"
+        },
+        {
+          "name": "Exeggcute",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_102_00.png"
+        },
+        {
+          "name": "Cubone",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_104_00.png"
+        },
+        {
+          "name": "Pichu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png"
+        }
+      ],
+      "5 km Eggs": [
+        {
+          "name": "Rockruff",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png"
+        },
+        {
+          "name": "Salandit",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm757.icon.png"
+        },
+        {
+          "name": "Turtonator",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm776.icon.png"
+        },
+        {
+          "name": "Drampa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png"
+        },
+        {
+          "name": "Dhelmise",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2"
+        }
+      ],
+      "10 km Eggs": [
+        {
+          "name": "Oricorio (Baile Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fBAILE.icon.png"
+        },
+        {
+          "name": "Oricorio (Pom-Pom Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPOMPOM.icon.png"
+        },
+        {
+          "name": "Oricorio (Pa'u Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPAU.icon.png"
+        },
+        {
+          "name": "Oricorio (Sensu Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fSENSU.icon.png"
+        },
+        {
+          "name": "Comfey",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm764.icon.png"
+        }
+      ],
+      "raid_pokemon": {
+        "Three-Star Raids": [
+          {
+            "name": "Pyukumuku",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png"
+          }
+        ],
+        "Five-Star Raids": [
+          {
+            "name": "Type: Null",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_772_00.png"
+          },
+          {
+            "name": "Solgaleo",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm791.icon.png"
+          },
+          {
+            "name": "Lunala",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm792.icon.png"
+          }
+        ]
+      },
+      "Habitat Timed Research": [
+        {
+          "name": "Tapu Koko",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.icon.png"
+        },
+        {
+          "name": "Tapu Lele",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.icon.png"
+        },
+        {
+          "name": "Tapu Bulu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.icon.png"
+        },
+        {
+          "name": "Tapu Fini",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.icon.png"
+        }
+      ],
+      "Shiny Debuts": [
+        {
+          "name": "Type: Null",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_772_00_shiny.png"
+        },
+        {
+          "name": "Comfey",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm764.s.icon.png"
+        }
+      ],
+      "Shiny Poipole": [
+        {
+          "name": "Poipole",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm803.s.icon.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
+    "name": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+    "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-night-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1",
+    "title": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Pokémon GO Tour’s nighttime event is back! Ultra Night is a ticketed evening event that takes place after the daytime Pokémon GO Tour: Alola – Kaohsiung experience, with special gameplay, entertainment, and photo opportunities. Dates: February 19–21, 2027 Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan Time: 5:00 p.m. – 7:00 p.m. GMT+8 Add-on ticket price: NT$529 Ultra Night is an add-on to a primary Pokémon GO Tour: Alola – Kaohsiung ticket. Add-on tickets are NT$529.00 (or the equivalent pricing tier in your local currency, plus any applicable taxes and fees), and Trainers can buy up to three, one per night. Event gameplay is only available within Love River Bay and Pier-2 Art Center during the date and time on your add-on ticket. Tickets are nonrefundable and available while supplies last.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-night-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1",
+    "detail_types": [
+      "Pokémon GO Tour",
+      "In-Person Event",
+      "Add-On Event"
+    ],
+    "pokemon_sections": {
+      "Ultra Beast Raids": [
+        {
+          "name": "Nihilego",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm793.icon.png"
+        },
+        {
+          "name": "Buzzwole",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm794.icon.png"
+        },
+        {
+          "name": "Pheromosa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm795.icon.png"
+        },
+        {
+          "name": "Xurkitree",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm796.icon.png"
+        },
+        {
+          "name": "Celesteela",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm797.icon.png"
+        },
+        {
+          "name": "Kartana",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm798.icon.png"
+        },
+        {
+          "name": "Guzzlord",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm799.icon.png"
+        },
+        {
+          "name": "Stakataka",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm805.icon.png"
+        },
+        {
+          "name": "Blacephalon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm806.icon.png"
+        }
+      ],
+      "Nighttime Wild Encounters": [
+        {
+          "name": "Alolan Rattata",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png"
+        },
+        {
+          "name": "Clefairy",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_035_00.png"
+        },
+        {
+          "name": "Oddish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_043_00.png"
+        },
+        {
+          "name": "Spinarak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_167_00.png"
+        },
+        {
+          "name": "Misdreavus",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_200_00.png"
+        },
+        {
+          "name": "Teddiursa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_216_00.png"
+        },
+        {
+          "name": "Surskit",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_283_00.png"
+        },
+        {
+          "name": "Lunatone",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_337_00.png"
+        },
+        {
+          "name": "Elgyem",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00.png"
+        },
+        {
+          "name": "Vullaby",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_629_00.png"
+        },
+        {
+          "name": "Rockruff",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png"
+        },
+        {
+          "name": "Morelull",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png"
+        },
+        {
+          "name": "Greavard",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm971.icon.png"
+        }
+      ],
+      "spawns": [
+        {
+          "name": "Alolan Rattata",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png"
+        },
+        {
+          "name": "Clefairy",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_035_00.png"
+        },
+        {
+          "name": "Oddish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_043_00.png"
+        },
+        {
+          "name": "Spinarak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_167_00.png"
+        },
+        {
+          "name": "Misdreavus",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_200_00.png"
+        },
+        {
+          "name": "Teddiursa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_216_00.png"
+        },
+        {
+          "name": "Surskit",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_283_00.png"
+        },
+        {
+          "name": "Lunatone",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_337_00.png"
+        },
+        {
+          "name": "Elgyem",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00.png"
+        },
+        {
+          "name": "Vullaby",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_629_00.png"
+        },
+        {
+          "name": "Rockruff",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png"
+        },
+        {
+          "name": "Morelull",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png"
+        },
+        {
+          "name": "Greavard",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm971.icon.png"
+        },
+        {
+          "name": "Umbreon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_197_00.png"
+        },
+        {
+          "name": "Unown A",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png"
+        },
+        {
+          "name": "Unown L",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png"
+        },
+        {
+          "name": "Unown R",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_28.png"
+        },
+        {
+          "name": "Unown T",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_30.png"
+        },
+        {
+          "name": "Unown U",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
+    "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
+    "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alola-los-angeles-2027.jpg",
+    "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Pokémon GO Tour returns to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon. Dates: February 19–21, 2027 Location: Rose Bowl Stadium and Brookside Golf Course, Los Angeles, California Event hours: 9:00 a.m. – 5:00 p.m. PST each day Ticket price: US$30 An in-person ticket is required for daytime event gameplay. The ticket provides one selected event day. Optional add-ons extend citywide gameplay, and Ultra Night is sold separately.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alola-los-angeles-2027.jpg",
+    "detail_types": [
+      "Pokémon GO Tour",
+      "Location-specific"
+    ],
+    "pokemon_sections": {
+      "Four New Costumed Pikachu": [
+        {
+          "name": "Pikachu wearing Elio's cap",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Selene's beanie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Elio's hat",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Selene's hat",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png"
+        }
+      ],
+      "Ultra Night": [
+        {
+          "name": "Nihilego",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm793.icon.png"
+        },
+        {
+          "name": "Buzzwole",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm794.icon.png"
+        },
+        {
+          "name": "Pheromosa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm795.icon.png"
+        },
+        {
+          "name": "Xurkitree",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm796.icon.png"
+        },
+        {
+          "name": "Celesteela",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm797.icon.png"
+        },
+        {
+          "name": "Kartana",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm798.icon.png"
+        },
+        {
+          "name": "Guzzlord",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm799.icon.png"
+        },
+        {
+          "name": "Stakataka",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm805.icon.png"
+        },
+        {
+          "name": "Blacephalon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm806.icon.png"
+        }
+      ],
+      "Masterful Training Ground": [
+        {
+          "name": "Alolan Rattata",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png"
+        },
+        {
+          "name": "Alolan Grimer",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png"
+        },
+        {
+          "name": "Alolan Marowak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Pikipek",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm731.icon.png"
+        },
+        {
+          "name": "Yungoos",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm734.icon.png"
+        },
+        {
+          "name": "Crabrawler",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png"
+        },
+        {
+          "name": "Stufful",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm759.icon.png"
+        },
+        {
+          "name": "Passimian",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm766.icon.png"
+        },
+        {
+          "name": "Komala",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png"
+        }
+      ],
+      "Abundant Rocky Reef": [
+        {
+          "name": "Alolan Geodude",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png"
+        },
+        {
+          "name": "Alolan Marowak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Rockruff",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png"
+        },
+        {
+          "name": "Mareanie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png"
+        },
+        {
+          "name": "Dewpider",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png"
+        },
+        {
+          "name": "Fomantis",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm753.icon.png"
+        },
+        {
+          "name": "Wimpod",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png"
+        },
+        {
+          "name": "Bruxish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm779.icon.png"
+        }
+      ],
+      "Uncanny Mini Mart": [
+        {
+          "name": "Alolan Raichu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png"
+        },
+        {
+          "name": "Alolan Sandshrew",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png"
+        },
+        {
+          "name": "Alolan Vulpix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png"
+        },
+        {
+          "name": "Alolan Meowth",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Grubbin",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm736.icon.png"
+        },
+        {
+          "name": "Sandygast",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png"
+        },
+        {
+          "name": "Togedemaru",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm777.icon.png"
+        },
+        {
+          "name": "Mimikyu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm778.fDISGUISED.icon.png"
+        }
+      ],
+      "Paradise Surf Shack": [
+        {
+          "name": "Alolan Raichu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png"
+        },
+        {
+          "name": "Alolan Diglett",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png"
+        },
+        {
+          "name": "Alolan Exeggutor",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_103_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Cutiefly",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm742.icon.png"
+        },
+        {
+          "name": "Mudbray",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm749.icon.png"
+        },
+        {
+          "name": "Morelull",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png"
+        },
+        {
+          "name": "Bounsweet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm761.icon.png"
+        },
+        {
+          "name": "Oranguru",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm765.icon.png"
+        },
+        {
+          "name": "Jangmo-o",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm782.icon.png"
+        }
+      ],
+      "Across the Habitats": [
+        {
+          "name": "Drampa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png"
+        },
+        {
+          "name": "Dhelmise",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2"
+        }
+      ],
+      "Incense Encounters": [
+        {
+          "name": "Pikachu wearing Elio's cap",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Selene's beanie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Elio's hat",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Selene's hat",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png"
+        }
+      ],
+      "2 km Eggs": [
+        {
+          "name": "Alolan Sandshrew",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png"
+        },
+        {
+          "name": "Alolan Vulpix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png"
+        },
+        {
+          "name": "Alolan Diglett",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png"
+        },
+        {
+          "name": "Alolan Meowth",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png"
+        },
+        {
+          "name": "Alolan Geodude",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png"
+        },
+        {
+          "name": "Alolan Grimer",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png"
+        },
+        {
+          "name": "Exeggcute",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_102_00.png"
+        },
+        {
+          "name": "Cubone",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_104_00.png"
+        },
+        {
+          "name": "Pichu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png"
+        }
+      ],
+      "5 km Eggs": [
+        {
+          "name": "Rockruff",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png"
+        },
+        {
+          "name": "Salandit",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm757.icon.png"
+        },
+        {
+          "name": "Turtonator",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm776.icon.png"
+        },
+        {
+          "name": "Drampa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png"
+        },
+        {
+          "name": "Dhelmise",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2"
+        }
+      ],
+      "10 km Eggs": [
+        {
+          "name": "Oricorio (Baile Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fBAILE.icon.png"
+        },
+        {
+          "name": "Oricorio (Pom-Pom Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPOMPOM.icon.png"
+        },
+        {
+          "name": "Oricorio (Pa'u Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPAU.icon.png"
+        },
+        {
+          "name": "Oricorio (Sensu Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fSENSU.icon.png"
+        },
+        {
+          "name": "Comfey",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm764.icon.png"
+        }
+      ],
+      "raid_pokemon": {
+        "Three-Star Raids": [
+          {
+            "name": "Pyukumuku",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png"
+          }
+        ],
+        "Five-Star Raids": [
+          {
+            "name": "Type: Null",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_772_00.png"
+          },
+          {
+            "name": "Solgaleo",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm791.icon.png"
+          },
+          {
+            "name": "Lunala",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm792.icon.png"
+          }
+        ]
+      },
+      "Habitat Timed Research": [
+        {
+          "name": "Tapu Koko",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.icon.png"
+        },
+        {
+          "name": "Tapu Lele",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.icon.png"
+        },
+        {
+          "name": "Tapu Bulu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.icon.png"
+        },
+        {
+          "name": "Tapu Fini",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.icon.png"
+        }
+      ],
+      "Shiny Debuts": [
+        {
+          "name": "Type: Null",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_772_00_shiny.png"
+        },
+        {
+          "name": "Comfey",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm764.s.icon.png"
+        }
+      ],
+      "Shiny Poipole": [
+        {
+          "name": "Poipole",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm803.s.icon.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
@@ -2456,21 +3214,193 @@
     "is_ongoing": false
   },
   {
-    "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
-    "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
-    "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+    "name": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+    "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1",
+    "title": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
     "start_date": null,
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon. Dates: February 19–21, 2027 Location: Los Angeles, California Event hours: To be announced Join fellow Trainers for a real-world Pokémon GO Tour event with special in-person gameplay. Tickets for the in-person experiences and the global in-game event will be available next Season, along with more event details. Stay tuned! Read the official announcement .",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+    "description": "Pokémon GO Tour’s nighttime event is back! Ultra Night is a ticketed evening event that takes place after the daytime Pokémon GO Tour: Alola – Los Angeles experience, with special gameplay, entertainment, and photo opportunities. Dates: February 19–21, 2027 Location: Rose Bowl Stadium and Brookside Golf Course, Los Angeles, California Time: 6:00 p.m. – 8:00 p.m. PST Add-on ticket price: US$20 Ultra Night is an add-on to a primary Pokémon GO Tour: Alola – Los Angeles ticket. Add-on tickets are US$20.00 (or the equivalent pricing tier in your local currency, plus any applicable taxes and fees), and Trainers can buy up to three, one per night. Event gameplay is only available within Rose Bowl Stadium during the date and time on your add-on ticket. Tickets are nonrefundable and available while supplies last. Check-in: After purchasing your ticket, you will receive a unique pattern code to show event staff. If you are attending the daytime event on the same day, your code is scanned on first entry to Rose Bowl Stadium, and you can stay inside from 5:00 p.m. to 6:00 p.m. local time, when citywide raids are available in the stadium. Trainers arriving for Ultra Night only must pass a security scan before entering.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1",
     "detail_types": [
       "Pokémon GO Tour",
-      "Location-specific"
+      "In-Person Event",
+      "Add-On Event"
     ],
-    "pokemon_sections": {},
+    "pokemon_sections": {
+      "Ultra Beast Raids": [
+        {
+          "name": "Nihilego",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm793.icon.png"
+        },
+        {
+          "name": "Buzzwole",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm794.icon.png"
+        },
+        {
+          "name": "Pheromosa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm795.icon.png"
+        },
+        {
+          "name": "Xurkitree",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm796.icon.png"
+        },
+        {
+          "name": "Celesteela",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm797.icon.png"
+        },
+        {
+          "name": "Kartana",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm798.icon.png"
+        },
+        {
+          "name": "Guzzlord",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm799.icon.png"
+        },
+        {
+          "name": "Stakataka",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm805.icon.png"
+        },
+        {
+          "name": "Blacephalon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm806.icon.png"
+        }
+      ],
+      "Nighttime Wild Encounters": [
+        {
+          "name": "Alolan Rattata",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png"
+        },
+        {
+          "name": "Clefairy",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_035_00.png"
+        },
+        {
+          "name": "Oddish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_043_00.png"
+        },
+        {
+          "name": "Spinarak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_167_00.png"
+        },
+        {
+          "name": "Misdreavus",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_200_00.png"
+        },
+        {
+          "name": "Teddiursa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_216_00.png"
+        },
+        {
+          "name": "Surskit",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_283_00.png"
+        },
+        {
+          "name": "Lunatone",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_337_00.png"
+        },
+        {
+          "name": "Elgyem",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00.png"
+        },
+        {
+          "name": "Vullaby",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_629_00.png"
+        },
+        {
+          "name": "Rockruff",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png"
+        },
+        {
+          "name": "Morelull",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png"
+        },
+        {
+          "name": "Greavard",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm971.icon.png"
+        }
+      ],
+      "spawns": [
+        {
+          "name": "Alolan Rattata",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png"
+        },
+        {
+          "name": "Clefairy",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_035_00.png"
+        },
+        {
+          "name": "Oddish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_043_00.png"
+        },
+        {
+          "name": "Spinarak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_167_00.png"
+        },
+        {
+          "name": "Misdreavus",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_200_00.png"
+        },
+        {
+          "name": "Teddiursa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_216_00.png"
+        },
+        {
+          "name": "Surskit",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_283_00.png"
+        },
+        {
+          "name": "Lunatone",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_337_00.png"
+        },
+        {
+          "name": "Elgyem",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00.png"
+        },
+        {
+          "name": "Vullaby",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_629_00.png"
+        },
+        {
+          "name": "Rockruff",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png"
+        },
+        {
+          "name": "Morelull",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png"
+        },
+        {
+          "name": "Greavard",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm971.icon.png"
+        },
+        {
+          "name": "Umbreon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_197_00.png"
+        },
+        {
+          "name": "Unown A",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png"
+        },
+        {
+          "name": "Unown L",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png"
+        },
+        {
+          "name": "Unown R",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_28.png"
+        },
+        {
+          "name": "Unown T",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_30.png"
+        },
+        {
+          "name": "Unown U",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
@@ -2560,18 +3490,437 @@
   {
     "name": "Pokémon GO Tour: Alola - Global 2027",
     "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.jpg",
     "title": "Pokémon GO Tour: Alola - Global 2027",
     "start_date": null,
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon. Dates: February 27–28, 2027 Location: Worldwide Event hours: To be announced Trainers around the world can join the global finale of Pokémon GO Tour 2027. Tickets for the in-person experiences and the global in-game event will be available next Season, along with more event details. Stay tuned! Read the official announcement .",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+    "description": "Pokémon GO Tour returns to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon. The global event includes free gameplay and an optional paid ticket. Dates: February 27–28, 2027 Location: Worldwide Event hours: 10:00 a.m. to 6:00 p.m. local time each day",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.jpg",
     "detail_types": [
       "Pokémon GO Tour"
     ],
-    "pokemon_sections": {},
+    "pokemon_sections": {
+      "Four New Costumed Pikachu": [
+        {
+          "name": "Pikachu wearing Elio's cap",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Selene's beanie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Elio's hat",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png"
+        },
+        {
+          "name": "Pikachu wearing Selene's hat",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png"
+        }
+      ],
+      "Masterful Training Ground": [
+        {
+          "name": "Alolan Rattata",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png"
+        },
+        {
+          "name": "Alolan Grimer",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png"
+        },
+        {
+          "name": "Alolan Marowak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Pikipek",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm731.icon.png"
+        },
+        {
+          "name": "Yungoos",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm734.icon.png"
+        },
+        {
+          "name": "Crabrawler",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png"
+        },
+        {
+          "name": "Stufful",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm759.icon.png"
+        },
+        {
+          "name": "Passimian",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm766.icon.png"
+        },
+        {
+          "name": "Komala",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png"
+        }
+      ],
+      "Abundant Rocky Reef": [
+        {
+          "name": "Alolan Geodude",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png"
+        },
+        {
+          "name": "Alolan Marowak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Rockruff",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png"
+        },
+        {
+          "name": "Mareanie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png"
+        },
+        {
+          "name": "Dewpider",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png"
+        },
+        {
+          "name": "Fomantis",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm753.icon.png"
+        },
+        {
+          "name": "Wimpod",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png"
+        },
+        {
+          "name": "Bruxish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm779.icon.png"
+        }
+      ],
+      "Uncanny Mini Mart": [
+        {
+          "name": "Alolan Raichu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png"
+        },
+        {
+          "name": "Alolan Sandshrew",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png"
+        },
+        {
+          "name": "Alolan Vulpix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png"
+        },
+        {
+          "name": "Alolan Meowth",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Grubbin",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm736.icon.png"
+        },
+        {
+          "name": "Sandygast",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png"
+        },
+        {
+          "name": "Togedemaru",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm777.icon.png"
+        },
+        {
+          "name": "Mimikyu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm778.fDISGUISED.icon.png"
+        }
+      ],
+      "Paradise Surf Shack": [
+        {
+          "name": "Alolan Raichu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png"
+        },
+        {
+          "name": "Alolan Diglett",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png"
+        },
+        {
+          "name": "Alolan Exeggutor",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_103_61.png"
+        },
+        {
+          "name": "Rowlet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png"
+        },
+        {
+          "name": "Litten",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"
+        },
+        {
+          "name": "Popplio",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+        },
+        {
+          "name": "Cutiefly",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm742.icon.png"
+        },
+        {
+          "name": "Mudbray",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm749.icon.png"
+        },
+        {
+          "name": "Morelull",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png"
+        },
+        {
+          "name": "Bounsweet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm761.icon.png"
+        },
+        {
+          "name": "Oranguru",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm765.icon.png"
+        },
+        {
+          "name": "Jangmo-o",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm782.icon.png"
+        }
+      ],
+      "Incense Encounters": [
+        {
+          "name": "Tapu Koko",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.icon.png"
+        },
+        {
+          "name": "Tapu Lele",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.icon.png"
+        },
+        {
+          "name": "Tapu Bulu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.icon.png"
+        },
+        {
+          "name": "Tapu Fini",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.icon.png"
+        }
+      ],
+      "2 km Eggs": [
+        {
+          "name": "Alolan Sandshrew",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png"
+        },
+        {
+          "name": "Alolan Vulpix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png"
+        },
+        {
+          "name": "Alolan Diglett",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png"
+        },
+        {
+          "name": "Alolan Meowth",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png"
+        },
+        {
+          "name": "Alolan Geodude",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png"
+        },
+        {
+          "name": "Alolan Grimer",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png"
+        },
+        {
+          "name": "Exeggcute",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_102_00.png"
+        },
+        {
+          "name": "Cubone",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_104_00.png"
+        },
+        {
+          "name": "Pichu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png"
+        }
+      ],
+      "5 km Eggs": [
+        {
+          "name": "Rockruff",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png"
+        },
+        {
+          "name": "Salandit",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm757.icon.png"
+        },
+        {
+          "name": "Turtonator",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm776.icon.png"
+        },
+        {
+          "name": "Drampa",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png"
+        },
+        {
+          "name": "Dhelmise",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2"
+        }
+      ],
+      "10 km Eggs": [
+        {
+          "name": "Oricorio (Baile Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fBAILE.icon.png"
+        },
+        {
+          "name": "Oricorio (Pom-Pom Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPOMPOM.icon.png"
+        },
+        {
+          "name": "Oricorio (Pa'u Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fPAU.icon.png"
+        },
+        {
+          "name": "Oricorio (Sensu Style)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm741.fSENSU.icon.png"
+        },
+        {
+          "name": "Comfey",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm764.icon.png"
+        }
+      ],
+      "raid_pokemon": {
+        "One-Star Raids": [
+          {
+            "name": "Pikachu wearing Elio's cap",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png"
+          },
+          {
+            "name": "Pikachu wearing Selene's beanie",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png"
+          },
+          {
+            "name": "Pikachu wearing Elio's hat",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png"
+          },
+          {
+            "name": "Pikachu wearing Selene's hat",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png"
+          }
+        ],
+        "Five-Star Raids — Both Days": [
+          {
+            "name": "Type: Null",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_772_00.png"
+          },
+          {
+            "name": "Tapu Koko",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.icon.png"
+          },
+          {
+            "name": "Tapu Lele",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.icon.png"
+          },
+          {
+            "name": "Tapu Bulu",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.icon.png"
+          },
+          {
+            "name": "Tapu Fini",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.icon.png"
+          }
+        ]
+      },
+      "Saturday, February 27": [
+        {
+          "name": "Lunala",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm792.icon.png"
+        }
+      ],
+      "Sunday, February 28": [
+        {
+          "name": "Solgaleo",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm791.icon.png"
+        }
+      ],
+      "Field Research": [
+        {
+          "name": "Pyukumuku",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png"
+        }
+      ],
+      "Shiny Poipole Masterwork Research": [
+        {
+          "name": "Poipole",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm803.s.icon.png"
+        },
+        {
+          "name": "Naganadel",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm804.s.icon.png"
+        }
+      ],
+      "Shiny Debuts": [
+        {
+          "name": "Type: Null",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_772_00_shiny.png"
+        },
+        {
+          "name": "Silvally",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_773_00_shiny.png"
+        },
+        {
+          "name": "Comfey",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm764.s.icon.png"
+        }
+      ],
+      "Shiny Poipole": [
+        {
+          "name": "Poipole",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm803.s.icon.png"
+        },
+        {
+          "name": "Naganadel",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm804.s.icon.png"
+        }
+      ],
+      "More Shiny Pokémon": [
+        {
+          "name": "Pyukumuku",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm771.s.icon.png"
+        },
+        {
+          "name": "Solgaleo",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm791.s.icon.png"
+        },
+        {
+          "name": "Lunala",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm792.s.icon.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
