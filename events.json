@@ -68,6 +68,10 @@
         {
           "name": "Shroomish",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_285_00.png"
+        },
+        {
+          "name": "Cherubi",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm420.icon.png"
         }
       ],
       "raid_pokemon": {
