@@ -1,429 +1,5 @@
 [
   {
-    "name": "December Community Day 2026",
-    "url": "https://leekduck.com/events/december-communityday2026/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-12-december-communityday2026/december-2026-community-day.jpg",
-    "title": "December Community Day 2026",
-    "start_date": null,
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "description": "Pokémon from Community Days in 2026 return for an end of the year celebration! The year is nearly behind us, which means it’s time to reflect on all the fun everyone had during this year’s Community Days. If you missed any, now’s your chance to catch up! The last Community Day of 2026 will take place over two days— Saturday, December 12, 2026, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time . Note: The only difference between Day 1 and Day 2 are the Pokémon appearing more frequently in the wild.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-12-december-communityday2026/december-2026-community-day.jpg",
-    "detail_types": [
-      "Community Day"
-    ],
-    "pokemon_sections": {
-      "Limited-time Evolution Requirement": [
-        {
-          "name": "Pawniard",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00.png"
-        },
-        {
-          "name": "Bisharp",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_625_00.png"
-        },
-        {
-          "name": "Kingambit",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm983.icon.png"
-        }
-      ],
-      "Shiny Pokémon from 2026 Community Days": [
-        {
-          "name": "Vulpix",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00_shiny.png"
-        },
-        {
-          "name": "Ninetales",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_00_shiny.png"
-        },
-        {
-          "name": "Alolan Vulpix",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61_shiny.png"
-        },
-        {
-          "name": "Alolan Ninetales",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_61_shiny.png"
-        },
-        {
-          "name": "Grookey",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.s.icon.png"
-        },
-        {
-          "name": "Thwackey",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm811.s.icon.png"
-        },
-        {
-          "name": "Rillaboom",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.s.icon.png"
-        },
-        {
-          "name": "Scorbunny",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.s.icon.png"
-        },
-        {
-          "name": "Raboot",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm814.s.icon.png"
-        },
-        {
-          "name": "Cinderace",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm815.s.icon.png"
-        },
-        {
-          "name": "Lechonk",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.s.icon.png"
-        },
-        {
-          "name": "Oinkologne",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm916.s.icon.png"
-        },
-        {
-          "name": "Oinkologne",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm916.fFEMALE.s.icon.png"
-        },
-        {
-          "name": "Tinkatink",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.s.icon.png"
-        },
-        {
-          "name": "Tinkatuff",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm958.s.icon.png"
-        },
-        {
-          "name": "Tinkaton",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm959.s.icon.png"
-        },
-        {
-          "name": "Piplup",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00_shiny.png"
-        },
-        {
-          "name": "Prinplup",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_394_00_shiny.png"
-        },
-        {
-          "name": "Empoleon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_395_00_shiny.png"
-        },
-        {
-          "name": "Zorua",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.s.icon.png"
-        },
-        {
-          "name": "Zoroark",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm571.s.icon.png"
-        },
-        {
-          "name": "Pawniard",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00_shiny.png"
-        },
-        {
-          "name": "Bisharp",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_625_00_shiny.png"
-        },
-        {
-          "name": "Kingambit",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm983.s.icon.png"
-        },
-        {
-          "name": "Sobble",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.s.icon.png"
-        },
-        {
-          "name": "Drizzile",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm817.s.icon.png"
-        },
-        {
-          "name": "Inteleon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm818.s.icon.png"
-        },
-        {
-          "name": "Nickit",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.s.icon.png"
-        },
-        {
-          "name": "Thievul",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm828.s.icon.png"
-        },
-        {
-          "name": "Frigibax",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.s.icon.png"
-        },
-        {
-          "name": "Arctibax",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm997.s.icon.png"
-        },
-        {
-          "name": "Baxcalibur",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm998.s.icon.png"
-        },
-        {
-          "name": "Gible",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00_shiny.png"
-        },
-        {
-          "name": "Gabite",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_444_00_shiny.png"
-        },
-        {
-          "name": "Garchomp",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00_shiny.png"
-        },
-        {
-          "name": "Deino",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00_shiny.png"
-        },
-        {
-          "name": "Zweilous",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_634_00_shiny.png"
-        },
-        {
-          "name": "Hydreigon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_635_00_shiny.png"
-        }
-      ],
-      "Ninetales": [
-        {
-          "name": "Vulpix",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00.png"
-        },
-        {
-          "name": "Ninetales",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_00.png"
-        }
-      ],
-      "Alolan Ninetales": [
-        {
-          "name": "Alolan Vulpix",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png"
-        },
-        {
-          "name": "Alolan Ninetales",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_61.png"
-        }
-      ],
-      "Empoleon": [
-        {
-          "name": "Piplup",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00.png"
-        },
-        {
-          "name": "Prinplup",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_394_00.png"
-        },
-        {
-          "name": "Empoleon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_395_00.png"
-        }
-      ],
-      "Garchomp": [
-        {
-          "name": "Gible",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png"
-        },
-        {
-          "name": "Gabite",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_444_00.png"
-        },
-        {
-          "name": "Garchomp",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00.png"
-        }
-      ],
-      "Zoroark": [
-        {
-          "name": "Zorua",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.icon.png"
-        },
-        {
-          "name": "Zoroark",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm571.icon.png"
-        }
-      ],
-      "Hydreigon": [
-        {
-          "name": "Deino",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00.png"
-        },
-        {
-          "name": "Zweilous",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_634_00.png"
-        },
-        {
-          "name": "Hydreigon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_635_00.png"
-        }
-      ],
-      "Rillaboom": [
-        {
-          "name": "Grookey",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png"
-        },
-        {
-          "name": "Thwackey",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm811.icon.png"
-        },
-        {
-          "name": "Rillaboom",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png"
-        }
-      ],
-      "Cinderace": [
-        {
-          "name": "Scorbunny",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.icon.png"
-        },
-        {
-          "name": "Raboot",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm814.icon.png"
-        },
-        {
-          "name": "Cinderace",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm815.icon.png"
-        }
-      ],
-      "Inteleon": [
-        {
-          "name": "Sobble",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.icon.png"
-        },
-        {
-          "name": "Drizzile",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm817.icon.png"
-        },
-        {
-          "name": "Inteleon",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm818.icon.png"
-        }
-      ],
-      "Thievul": [
-        {
-          "name": "Nickit",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.icon.png"
-        },
-        {
-          "name": "Thievul",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm828.icon.png"
-        }
-      ],
-      "Oinkologne": [
-        {
-          "name": "Lechonk",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.icon.png"
-        },
-        {
-          "name": "Oinkologne",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm916.icon.png"
-        },
-        {
-          "name": "Oinkologne",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm916.fFEMALE.icon.png"
-        }
-      ],
-      "Tinkaton": [
-        {
-          "name": "Tinkatink",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.icon.png"
-        },
-        {
-          "name": "Tinkatuff",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm958.icon.png"
-        },
-        {
-          "name": "Tinkaton",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm959.icon.png"
-        }
-      ],
-      "Kingambit": [
-        {
-          "name": "Pawniard",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00.png"
-        },
-        {
-          "name": "Bisharp",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_625_00.png"
-        },
-        {
-          "name": "Kingambit",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm983.icon.png"
-        }
-      ],
-      "Baxcalibur": [
-        {
-          "name": "Frigibax",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png"
-        },
-        {
-          "name": "Arctibax",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm997.icon.png"
-        },
-        {
-          "name": "Baxcalibur",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm998.icon.png"
-        }
-      ],
-      "spawns": [
-        {
-          "name": "Vulpix",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00.png"
-        },
-        {
-          "name": "Alolan Vulpix",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png"
-        },
-        {
-          "name": "Grookey",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png"
-        },
-        {
-          "name": "Scorbunny",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.icon.png"
-        },
-        {
-          "name": "Lechonk",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.icon.png"
-        },
-        {
-          "name": "Tinkatink",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.icon.png"
-        },
-        {
-          "name": "Piplup",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00.png"
-        },
-        {
-          "name": "Zorua",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.icon.png"
-        },
-        {
-          "name": "Pawniard",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00.png"
-        },
-        {
-          "name": "Sobble",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.icon.png"
-        },
-        {
-          "name": "Nickit",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.icon.png"
-        },
-        {
-          "name": "Frigibax",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png"
-        },
-        {
-          "name": "Gible",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png"
-        },
-        {
-          "name": "Deino",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00.png"
-        }
-      ]
-    },
-    "is_ongoing": false
-  },
-  {
     "name": "Pokémon Champions Celebration Event 2026",
     "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg",
@@ -810,7 +386,7 @@
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks! During a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore , Catch , or Battle . Your choice will shape the Timed Research tasks and bonuses throughout the week. You may have different research opportunities than other Trainers.",
+    "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks! During a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore , Catch , or Battle . Your choice will shape the Timed Research tasks and bonuses throughout the week.",
     "hero_image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
     "detail_types": [
       "Choose Your Path"
@@ -1273,20 +849,41 @@
     "is_ongoing": false
   },
   {
-    "name": "January Community Day Classic",
+    "name": "Treecko Community Day Classic",
     "url": "https://leekduck.com/events/january-communitydayclassic2027/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/cd-default.jpg",
-    "title": "January Community Day Classic",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
+    "title": "Treecko Community Day Classic",
     "start_date": null,
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "The January Community Day Classic event will take place on January 2, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+    "description": "Treecko, the Wood Gecko Pokémon, will be featured during January Community Day Classic! The event takes place on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
     "detail_types": [
       "Community Day"
     ],
-    "pokemon_sections": {},
+    "pokemon_sections": {
+      "Shiny": [
+        {
+          "name": "Treecko",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00_shiny.png"
+        },
+        {
+          "name": "Grovyle",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_253_00_shiny.png"
+        },
+        {
+          "name": "Sceptile",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_254_00_shiny.png"
+        }
+      ],
+      "spawns": [
+        {
+          "name": "Treecko",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
@@ -1442,6 +1039,30 @@
     "is_ongoing": false
   },
   {
+    "name": "Dynamax Roggenrola during Max Monday",
+    "url": "https://leekduck.com/events/max-mondays-2027-01-04/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
+    "title": "Dynamax Roggenrola during Max Monday",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Dynamax Roggenrola may appear in Max Battles from January 4, 2027 through January 10, 2027 . During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+    "detail_types": [
+      "Max Mondays"
+    ],
+    "pokemon_sections": {
+      "Menu": [
+        {
+          "name": "Roggenrola",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_524_00.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
     "name": "GO Pass: December",
     "url": "https://leekduck.com/events/go-pass-december-2026/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-01-go-pass-december-2026/go-pass-december-2026.jpg",
@@ -1568,6 +1189,47 @@
     "is_ongoing": false
   },
   {
+    "name": "Mega Latios Raid Hour",
+    "url": "https://leekduck.com/events/raidhour20270106/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
+    "title": "Mega Latios Raid Hour",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+    "detail_types": [
+      "Raid Hour"
+    ],
+    "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "Machop Spotlight Hour",
+    "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/pokemonspotlighthour.jpg",
+    "title": "Machop Spotlight Hour",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+    "detail_types": [
+      "Pokémon Spotlight Hour"
+    ],
+    "pokemon_sections": {
+      "spawns": [
+        {
+          "name": "Machop",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
     "name": "Super Mega Raid Day",
     "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
@@ -1585,6 +1247,47 @@
     "is_ongoing": false
   },
   {
+    "name": "Winter Marathon: Warming Up",
+    "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+    "title": "Winter Marathon: Warming Up",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Winter Marathon: Warming Up is scheduled for January 5–11, 2027. Times are provisional. Stay tuned for event details.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+    "detail_types": [
+      "Event"
+    ],
+    "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "Dynamax Slowpoke during Max Monday",
+    "url": "https://leekduck.com/events/max-mondays-2027-01-11/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
+    "title": "Dynamax Slowpoke during Max Monday",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Dynamax Slowpoke may appear in Max Battles from January 11, 2027 through January 17, 2027 . During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+    "detail_types": [
+      "Max Mondays"
+    ],
+    "pokemon_sections": {
+      "Menu": [
+        {
+          "name": "Slowpoke",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_079_00.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
     "name": "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations",
     "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/gobattle-greatleague-key.jpg",
@@ -1599,6 +1302,75 @@
       "GO Battle League"
     ],
     "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "Mega Latios in Mega Raids",
+    "url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-latios-mega-latias.jpg",
+    "title": "Mega Latios in Mega Raids",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Mega Latios will appear in Mega Raids from January 6, 2027 through January 12, 2027. Raid bosses change at 6:00 a.m. local time. Mega Latios Raid Hour will take place on January 6 from 6:00 p.m. to 7:00 p.m. local time.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+    "detail_types": [
+      "Raid Battles"
+    ],
+    "pokemon_sections": {
+      "Shiny": [
+        {
+          "name": "Latios",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png"
+        },
+        {
+          "name": "Mega Latios",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.s.icon.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
+    "name": "Mega Latias Raid Hour",
+    "url": "https://leekduck.com/events/raidhour20270113/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
+    "title": "Mega Latias Raid Hour",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+    "detail_types": [
+      "Raid Hour"
+    ],
+    "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "Shroomish Spotlight Hour",
+    "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/pokemonspotlighthour.jpg",
+    "title": "Shroomish Spotlight Hour",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+    "detail_types": [
+      "Pokémon Spotlight Hour"
+    ],
+    "pokemon_sections": {
+      "spawns": [
+        {
+          "name": "Shroomish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
@@ -1653,6 +1425,30 @@
     "is_ongoing": false
   },
   {
+    "name": "Dynamax Mareanie during Max Monday",
+    "url": "https://leekduck.com/events/max-mondays-2027-01-18/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
+    "title": "Dynamax Mareanie during Max Monday",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Dynamax Mareanie may appear in Max Battles from January 18, 2027 through January 24, 2027 . During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+    "detail_types": [
+      "Max Mondays"
+    ],
+    "pokemon_sections": {
+      "Menu": [
+        {
+          "name": "Mareanie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pm747.icon.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
     "name": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
     "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
@@ -1667,6 +1463,83 @@
       "GO Battle League"
     ],
     "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "Mega Latias in Mega Raids",
+    "url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-latios-mega-latias.jpg",
+    "title": "Mega Latias in Mega Raids",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Mega Latias will appear in Mega Raids from January 13, 2027 through January 19, 2027. Raid bosses change at 6:00 a.m. local time. Mega Latias Raid Hour will take place on January 13 from 6:00 p.m. to 7:00 p.m. local time.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+    "detail_types": [
+      "Raid Battles"
+    ],
+    "pokemon_sections": {
+      "Shiny": [
+        {
+          "name": "Latias",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png"
+        },
+        {
+          "name": "Mega Latias",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.s.icon.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
+    "name": "Raikou, Entei, and Suicune Raid Hour",
+    "url": "https://leekduck.com/events/raidhour20270120/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
+    "title": "Raikou, Entei, and Suicune Raid Hour",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+    "detail_types": [
+      "Raid Hour"
+    ],
+    "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+    "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/pokemonspotlighthour.jpg",
+    "title": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+    "detail_types": [
+      "Pokémon Spotlight Hour"
+    ],
+    "pokemon_sections": {
+      "spawns": [
+        {
+          "name": "Goldeen",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png"
+        },
+        {
+          "name": "Remoraid",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png"
+        },
+        {
+          "name": "Finneon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
@@ -1687,6 +1560,47 @@
     "is_ongoing": false
   },
   {
+    "name": "Gone Fishing",
+    "url": "https://leekduck.com/events/gone-fishing-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+    "title": "Gone Fishing",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+    "detail_types": [
+      "Event"
+    ],
+    "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "Dynamax Trapinch during Max Monday",
+    "url": "https://leekduck.com/events/max-mondays-2027-01-25/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
+    "title": "Dynamax Trapinch during Max Monday",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Dynamax Trapinch may appear in Max Battles from January 25, 2027 through January 31, 2027 . During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+    "detail_types": [
+      "Max Mondays"
+    ],
+    "pokemon_sections": {
+      "Menu": [
+        {
+          "name": "Trapinch",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_328_00.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
     "name": "Master League: Mega Edition and Master League | Daydream Destinations",
     "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/gobattleleague-master-key.jpg",
@@ -1701,6 +1615,107 @@
       "GO Battle League"
     ],
     "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "Mega Mawile in Mega Raids",
+    "url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-default.jpg",
+    "title": "Mega Mawile in Mega Raids",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Mega Mawile will appear in Mega Raids from January 20, 2027 through January 26, 2027. Raid bosses change at 6:00 a.m. local time.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+    "detail_types": [
+      "Raid Battles"
+    ],
+    "pokemon_sections": {
+      "Shiny": [
+        {
+          "name": "Mawile",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_00_shiny.png"
+        },
+        {
+          "name": "Mega Mawile",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51_shiny.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
+    "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+    "url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/ultrabonusbeasts.jpg",
+    "title": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Raikou, Entei, and Suicune will appear in five-star raid battles from January 20, 2027 through January 26, 2027. Raid bosses change at 6:00 a.m. local time. Raikou, Entei, and Suicune Raid Hour will take place on January 20 from 6:00 p.m. to 7:00 p.m. local time.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg",
+    "detail_types": [
+      "Raid Battles"
+    ],
+    "pokemon_sections": {
+      "Shiny": [
+        {
+          "name": "Raikou",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00_shiny.png"
+        },
+        {
+          "name": "Entei",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00_shiny.png"
+        },
+        {
+          "name": "Suicune",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00_shiny.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
+    "name": "Reshiram Raid Hour",
+    "url": "https://leekduck.com/events/raidhour20270127/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
+    "title": "Reshiram Raid Hour",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+    "detail_types": [
+      "Raid Hour"
+    ],
+    "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "Stunky Spotlight Hour",
+    "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/pokemonspotlighthour.jpg",
+    "title": "Stunky Spotlight Hour",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+    "detail_types": [
+      "Pokémon Spotlight Hour"
+    ],
+    "pokemon_sections": {
+      "spawns": [
+        {
+          "name": "Stunky",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
@@ -1752,6 +1767,84 @@
       "GO Battle League"
     ],
     "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "Shadow Palkia in Shadow Raids",
+    "url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/palkiaraid.jpg",
+    "title": "Shadow Palkia in Shadow Raids",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Shadow Palkia will appear in five-star Shadow Raids from January 6, 2027 through February 2, 2027.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg",
+    "detail_types": [
+      "Raid Battles"
+    ],
+    "pokemon_sections": {
+      "raid_pokemon": {
+        "In 5-Star Shadow Raids": [
+          {
+            "name": "Palkia",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_484_00.png"
+          }
+        ]
+      }
+    },
+    "is_ongoing": false
+  },
+  {
+    "name": "Mega Steelix in Mega Raids",
+    "url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-default.jpg",
+    "title": "Mega Steelix in Mega Raids",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Mega Steelix will appear in Mega Raids from January 27, 2027 through February 2, 2027. Raid bosses change at 6:00 a.m. local time.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+    "detail_types": [
+      "Raid Battles"
+    ],
+    "pokemon_sections": {
+      "Shiny": [
+        {
+          "name": "Steelix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_208_00_shiny.png"
+        },
+        {
+          "name": "Mega Steelix",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.s.icon.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
+    "name": "Reshiram in 5-star Raid Battles",
+    "url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/reshiram.jpg",
+    "title": "Reshiram in 5-star Raid Battles",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027. Raid bosses change at 6:00 a.m. local time. Reshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/reshiram.jpg",
+    "detail_types": [
+      "Raid Battles"
+    ],
+    "pokemon_sections": {
+      "Shiny": [
+        {
+          "name": "Reshiram",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00_shiny.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
