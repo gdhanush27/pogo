@@ -386,7 +386,7 @@
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks! During a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore , Catch , or Battle . Your choice will shape the Timed Research tasks and bonuses throughout the week.",
+    "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks! Trainers may receive the weekly or daily version. Choose Explore , Catch , or Battle to determine your Timed Research tasks and bonus.",
     "hero_image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
     "detail_types": [
       "Choose Your Path"
@@ -675,6 +675,23 @@
     "is_ongoing": false
   },
   {
+    "name": "Holiday Gift Timed Research",
+    "url": "https://leekduck.com/events/holiday-gift-timed-research/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/winter-timed-research.jpg",
+    "title": "Holiday Gift Timed Research",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news. Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+    "detail_types": [
+      "Timed Research"
+    ],
+    "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
     "name": "Dynamax Magikarp during Max Monday",
     "url": "https://leekduck.com/events/max-mondays-2026-12-28/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
@@ -884,6 +901,23 @@
         }
       ]
     },
+    "is_ongoing": false
+  },
+  {
+    "name": "Earn XP Every Day",
+    "url": "https://leekduck.com/events/earn-xp-every-day/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/winter-timed-research.jpg",
+    "title": "Earn XP Every Day",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Complete daily Timed Research in the Events tab to earn up to 27,000 XP per day . Pokémon GO announced a total of 540,000 XP across 20 days. Complete each day’s tasks and claim the rewards before 10:00 a.m. local time the next day .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+    "detail_types": [
+      "Timed Research"
+    ],
+    "pokemon_sections": {},
     "is_ongoing": false
   },
   {
@@ -1249,18 +1283,103 @@
   {
     "name": "Winter Marathon: Warming Up",
     "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
     "title": "Winter Marathon: Warming Up",
     "start_date": null,
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "Winter Marathon: Warming Up is scheduled for January 5–11, 2027. Times are provisional. Stay tuned for event details.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+    "description": "Hatch event-themed 5 km Eggs, unlock bonuses through the Winter Marathon GO Pass, and complete free Timed Research to encounter Pikachu wearing a marathon visor. Winter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
     "detail_types": [
       "Event"
     ],
-    "pokemon_sections": {},
+    "pokemon_sections": {
+      "Shiny Debut": [
+        {
+          "name": "Clobbopus",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.s.icon.png"
+        }
+      ],
+      "Eggs": [
+        {
+          "name": "Galarian Farfetch'd",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_083_31.png"
+        },
+        {
+          "name": "Tyrogue",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png"
+        },
+        {
+          "name": "Riolu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_447_00.png"
+        },
+        {
+          "name": "Clobbopus",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.icon.png"
+        }
+      ],
+      "Field Research": [
+        {
+          "name": "Mankey",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_056_00.png"
+        },
+        {
+          "name": "Machop",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png"
+        },
+        {
+          "name": "Scraggy",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_559_00.png"
+        },
+        {
+          "name": "Crabrawler",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png"
+        },
+        {
+          "name": "Clobbopus",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.icon.png"
+        },
+        {
+          "name": "Flamigo",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png"
+        }
+      ],
+      "Free Timed Research": [
+        {
+          "name": "Marathon Visor Pikachu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fVISOR_2026.icon.png"
+        }
+      ],
+      "Shiny": [
+        {
+          "name": "Clobbopus",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.s.icon.png"
+        },
+        {
+          "name": "Grapploct",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm853.s.icon.png"
+        }
+      ],
+      "spawns": [
+        {
+          "name": "Mankey",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_056_00.png"
+        },
+        {
+          "name": "Machop",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png"
+        },
+        {
+          "name": "Makuhita",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_296_00.png"
+        },
+        {
+          "name": "Scraggy",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_559_00.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
@@ -1391,20 +1510,41 @@
     "is_ongoing": false
   },
   {
-    "name": "January Community Day",
+    "name": "Charcadet Community Day",
     "url": "https://leekduck.com/events/january-communityday2027/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/cd-default.jpg",
-    "title": "January Community Day",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
+    "title": "Charcadet Community Day",
     "start_date": null,
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "The January Community Day event will take place on January 16, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+    "description": "Charcadet, the Fire Child Pokémon, is the featured Pokémon for January Community Day. The event takes place on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
     "detail_types": [
       "Community Day"
     ],
-    "pokemon_sections": {},
+    "pokemon_sections": {
+      "Shiny": [
+        {
+          "name": "Charcadet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.s.icon.png"
+        },
+        {
+          "name": "Armarouge",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm936.s.icon.png"
+        },
+        {
+          "name": "Ceruledge",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm937.s.icon.png"
+        }
+      ],
+      "spawns": [
+        {
+          "name": "Charcadet",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.icon.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
