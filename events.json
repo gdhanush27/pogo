@@ -1304,6 +1304,30 @@
     "is_ongoing": false
   },
   {
+    "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+    "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-battle-day-makeup.jpg",
+    "title": "[Makeup] Gigantamax Inteleon Max Battle Day",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Gigantamax Inteleon returns on Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. local time . This makeup event is only available in time zones from GMT+8 through GMT+14 . Pokémon GO announced this makeup event after technical issues affected Trainers during the December 5 Max Battle Day .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-battle-day-makeup.jpg",
+    "detail_types": [
+      "Max Battles"
+    ],
+    "pokemon_sections": {
+      "Features": [
+        {
+          "name": "Gigantamax Inteleon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/poke_capture_0818_000_mf_g_00000000_f_n.png"
+        }
+      ]
+    },
+    "is_ongoing": false
+  },
+  {
     "name": "Choose Your Path: Daydream Destinations (January 12, 2027)",
     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
