@@ -1,39 +1,5 @@
 [
   {
-    "name": "Minior Showers: Geminids 2026",
-    "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/minior-showers-2026.jpg",
-    "title": "Minior Showers: Geminids 2026",
-    "start_date": null,
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "description": "Explore by starlight during the Geminids meteor shower for a chance to encounter Minior in Pokémon GO! This Minior Shower runs from December 11, 2026 at 5:00 p.m. to December 16, 2026 at 11:59 p.m. local time .",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
-    "detail_types": [
-      "Event"
-    ],
-    "pokemon_sections": {
-      "Pokémon Debut": [
-        {
-          "name": "Minior (Red Core)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png"
-        },
-        {
-          "name": "Minior (Blue Core)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png"
-        }
-      ],
-      "spawns": [
-        {
-          "name": "Minior (Meteor Form)",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png"
-        }
-      ]
-    },
-    "is_ongoing": false
-  },
-  {
     "name": "Bergmite Spotlight Hour",
     "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/pokemonspotlighthour.jpg",
@@ -1651,6 +1617,23 @@
     "hero_image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
     "detail_types": [
       "Choose Your Path"
+    ],
+    "pokemon_sections": {},
+    "is_ongoing": false
+  },
+  {
+    "name": "GO Pass: January",
+    "url": "https://leekduck.com/events/go-pass-january-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg",
+    "title": "GO Pass: January",
+    "start_date": null,
+    "start_time": null,
+    "end_date": null,
+    "end_time": null,
+    "description": "Reshiram and the Lucky Trinket ring in the new year on GO Pass: January! The GO Pass and GO Pass Deluxe for January will be available from January 5, 2027 at 10:00 am to February 2, 2027 at 10:00 am local time.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg",
+    "detail_types": [
+      "GO Pass"
     ],
     "pokemon_sections": {},
     "is_ongoing": false
