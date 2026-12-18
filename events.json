@@ -1431,18 +1431,159 @@
   {
     "name": "Gone Fishing",
     "url": "https://leekduck.com/events/gone-fishing-2027/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-19-gone-fishing-2027/gone-fishing-2027.jpg",
     "title": "Gone Fishing",
     "start_date": null,
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+    "description": "Wishiwashi makes its Pokémon GO debut in Party Play encounters, and Shiny Tatsugiri can be encountered for the first time! Rainy Lure Modules attract event-themed Pokémon, Dondozo and Pyukumuku appear in raids, and an event GO Pass offers rewards and milestone bonuses. The event runs from January 19, 2027 at 10 am to January 25, 2027 at 8 pm local time .",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-19-gone-fishing-2027/gone-fishing-2027.jpg",
     "detail_types": [
       "Event"
     ],
-    "pokemon_sections": {},
+    "pokemon_sections": {
+      "Pokémon Debut": [
+        {
+          "name": "Wishiwashi (Solo Form)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm746.fSOLO.icon.png"
+        },
+        {
+          "name": "Wishiwashi (School Form)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm746.fSCHOOL.icon.png"
+        }
+      ],
+      "Rainy Lure Modules": [
+        {
+          "name": "Slowpoke",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_079_00.png"
+        },
+        {
+          "name": "Shellder",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_090_00.png"
+        },
+        {
+          "name": "Staryu",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_120_00.png"
+        },
+        {
+          "name": "Magikarp",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_129_00.png"
+        },
+        {
+          "name": "Gyarados",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_130_00.png"
+        },
+        {
+          "name": "Lapras",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_131_00.png"
+        },
+        {
+          "name": "Feraligatr",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_160_00.png"
+        },
+        {
+          "name": "Sharpedo",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_319_00.png"
+        },
+        {
+          "name": "Wailmer",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_320_00.png"
+        },
+        {
+          "name": "Dewpider",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png"
+        },
+        {
+          "name": "Arrokuda",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0846_000_mf_n_00000000_f_n.png"
+        }
+      ],
+      "January 22 at 10 am to January 25 at 8 pm local time": [
+        {
+          "name": "Starmie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_121_00.png"
+        },
+        {
+          "name": "Mantine",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_226_00.png"
+        },
+        {
+          "name": "Wailord",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_321_00.png"
+        },
+        {
+          "name": "Frillish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_592_00.png"
+        },
+        {
+          "name": "Frillish",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_592_01.png"
+        },
+        {
+          "name": "Mareanie",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png"
+        }
+      ],
+      "raid_pokemon": {
+        "One-Star Raids": [
+          {
+            "name": "Tatsugiri (Curly)",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm978.fCURLY.icon.png"
+          },
+          {
+            "name": "Tatsugiri (Droopy)",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm978.fDROOPY.icon.png"
+          },
+          {
+            "name": "Tatsugiri (Stretchy)",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm978.fSTRETCHY.icon.png"
+          }
+        ],
+        "Three-Star Raids": [
+          {
+            "name": "Pyukumuku",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm771.icon.png"
+          },
+          {
+            "name": "Dondozo",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm977.icon.png"
+          }
+        ]
+      },
+      "Shiny Tatsugiri Debut": [
+        {
+          "name": "Tatsugiri (Curly)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm978.fCURLY.s.icon.png"
+        },
+        {
+          "name": "Tatsugiri (Droopy)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm978.fDROOPY.s.icon.png"
+        },
+        {
+          "name": "Tatsugiri (Stretchy)",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm978.fSTRETCHY.s.icon.png"
+        }
+      ],
+      "spawns": [
+        {
+          "name": "Goldeen",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png"
+        },
+        {
+          "name": "Magikarp",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_129_00.png"
+        },
+        {
+          "name": "Remoraid",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png"
+        },
+        {
+          "name": "Finneon",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
