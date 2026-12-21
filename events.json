@@ -1,51 +1,5 @@
 [
   {
-    "name": "Clone Special Raid Day",
-    "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
-    "title": "Clone Special Raid Day",
-    "start_date": null,
-    "start_time": null,
-    "end_date": null,
-    "end_time": null,
-    "description": "Armored Mewtwo and Clone Pokémon return during Clone Special Raid Day on December 19, 2026! This all-day event features Clone Pokémon in raids and Armored Mewtwo from 2:00 p.m. to 5:00 p.m. local time.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
-    "detail_types": [
-      "Raid Day"
-    ],
-    "pokemon_sections": {
-      "raid_pokemon": {
-        "In 1-Star Raids": [
-          {
-            "name": "Pikachu",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0025_00_pgo_copy2019.png"
-          }
-        ],
-        "In 3-Star Raids": [
-          {
-            "name": "Venusaur",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0003_00_pgo_copy2019.png"
-          },
-          {
-            "name": "Charizard",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0006_00_pgo_copy2019.png"
-          },
-          {
-            "name": "Blastoise",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0009_00_pgo_copy2019.png"
-          }
-        ],
-        "In 5-Star Raids": [
-          {
-            "name": "Armored Mewtwo",
-            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0150_00_pgo_a.png"
-          }
-        ]
-      }
-    },
-    "is_ongoing": false
-  },
-  {
     "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
     "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
     "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
