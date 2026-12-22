@@ -195,19 +195,19 @@
       "Pokémon Debuts": [
         {
           "name": "Winter Attire Tangela",
-          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm114.fWINTER_2026_01.icon.png"
         },
         {
           "name": "Winter Attire Tangrowth",
-          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm465.fWINTER_2026_01.icon.png"
         },
         {
           "name": "Winter Attire Paldean Wooper",
-          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm194.fPALDEA_WINTER_2026_01.icon.png"
         },
         {
           "name": "Winter Attire Clodsire",
-          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm980.fWINTER_2026_01.icon.png"
         }
       ],
       "Mega Glalie: Super Max Level": [
@@ -238,7 +238,7 @@
           },
           {
             "name": "Winter Attire Tangrowth",
-            "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png"
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm465.fWINTER_2026_01.icon.png"
           },
           {
             "name": "Winter Attire Charjabug",
@@ -246,7 +246,13 @@
           },
           {
             "name": "Winter Attire Clodsire",
-            "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png"
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm980.fWINTER_2026_01.icon.png"
+          }
+        ],
+        "Mega Raids": [
+          {
+            "name": "Mega Glalie",
+            "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm362.fMEGA.icon.png"
           }
         ]
       },
@@ -270,6 +276,18 @@
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm225.fWINTER_2020.icon.png"
         },
         {
+          "name": "Snorunt",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_361_00.png"
+        },
+        {
+          "name": "Snover",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_459_00.png"
+        },
+        {
+          "name": "Galarian Darumaka",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_554_31.png"
+        },
+        {
           "name": "Vanillite",
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_582_00.png"
         },
@@ -278,12 +296,16 @@
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_615_00.png"
         },
         {
+          "name": "Bergmite",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png"
+        },
+        {
           "name": "Winter Attire Tangela",
-          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm114.fWINTER_2026_01.icon.png"
         },
         {
           "name": "Winter Attire Paldean Wooper",
-          "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm194.fPALDEA_WINTER_2026_01.icon.png"
         }
       ]
     },
@@ -1307,20 +1329,27 @@
     "is_ongoing": false
   },
   {
-    "name": "Max Battle Day",
-    "url": "https://leekduck.com/events/max-battle-day-january-2027/",
-    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
-    "title": "Max Battle Day",
+    "name": "Gigantamax Toxtricity Max Battle Day",
+    "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+    "image": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
+    "title": "Gigantamax Toxtricity Max Battle Day",
     "start_date": null,
     "start_time": null,
     "end_date": null,
     "end_time": null,
-    "description": "The Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
-    "hero_image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+    "description": "The Gigantamax Toxtricity Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm local time.",
+    "hero_image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
     "detail_types": [
       "Max Battles"
     ],
-    "pokemon_sections": {},
+    "pokemon_sections": {
+      "Featured Pokémon": [
+        {
+          "name": "Gigantamax Toxtricity",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm849.fGIGANTAMAX.icon.png"
+        }
+      ]
+    },
     "is_ongoing": false
   },
   {
