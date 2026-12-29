@@ -477,34 +477,70 @@
           }
         ]
       },
-      "Throw Curveballs": [
+      "Choose Abra Throw Curveballs": [
         {
           "name": "Abra",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_063_00.png"
+        },
+        {
+          "name": "Medicham",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_308_00.png"
+        },
+        {
+          "name": "Delphox",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_655_00.png"
+        },
+        {
+          "name": "Grumpig",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_326_00.png"
         },
         {
           "name": "Galarian Mr. Mime",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_122_31.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_122_31.png"
         }
       ],
-      "Spin PokéStops": [
+      "Choose Aipom Spin PokéStops": [
         {
           "name": "Aipom",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_190_00.png"
+        },
+        {
+          "name": "Machamp",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_068_00.png"
+        },
+        {
+          "name": "Alolan Marowak",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_105_61.png"
+        },
+        {
+          "name": "Emolga",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_587_00.png"
         },
         {
           "name": "Gardevoir",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_282_00.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_282_00.png"
         }
       ],
-      "Use Berries to Catch Pokémon": [
-        {
-          "name": "Mamoswine",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_473_00.png"
-        },
+      "Choose Popplio Use Berries to Catch Pokémon": [
         {
           "name": "Popplio",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png"
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png"
+        },
+        {
+          "name": "Donphan",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_232_00.png"
+        },
+        {
+          "name": "Girafarig",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_203_00.png"
+        },
+        {
+          "name": "Pyroar",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_668_00.png"
+        },
+        {
+          "name": "Mamoswine",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_473_00.png"
         }
       ],
       "Shiny": [
@@ -513,12 +549,12 @@
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00_shiny.png"
         },
         {
-          "name": "Aipom",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00_shiny.png"
+          "name": "Kadabra",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_064_00_shiny.png"
         },
         {
-          "name": "Popplio",
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.s.icon.png"
+          "name": "Alakazam",
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_065_00_shiny.png"
         }
       ]
     },
